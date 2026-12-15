@@ -73,8 +73,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.freedesktop.org/mesa/adriconf.git",
-                    "tag": "v2.7.5",
-                    "commit": "9962462101c2c7f2b7e767a9a667d2bbb3ff86a3"
+                    "tag": "v2.7.6",
+                    "commit": "9f0c99c0046c5cf3b602c4bdab33b4baaea72d3f"
                 }
             ]
         }
